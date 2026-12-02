@@ -13,7 +13,7 @@ How to run the game:
 3. Right click 'game.py' or 'game_v2.py', depending on which version of the game player decides to play, and run with python.(does not run on pycharm)If you do not have python downloaded on your PC, please visit python's official website: https://www.python.org/downloads/
 
 Important details：
-1. For the first version of the game, make the window fullscreen or you will miss some texts.
+1. For the first version of the game, make the window fullscreen or else you will miss some texts.
 2. For the first version of the game, input your choice in the terminal window, game window is just for output.
 
 AI use:
