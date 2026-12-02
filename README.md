@@ -1,6 +1,6 @@
 # Before-the-letter-opens
 
-CCST9077 group 22 final project. A game that comes from the idea of quantum communication, more specifically, BB84 protocal.
+CCST9077 group 22 final project. A game that comes from the idea of quantum communication, more specifically, BB84 protocol.
 The repository was created in Github in November 27, 2026 (Some of the codes have already been done before this date)
 Repository website: https://github.com/hyz-eason/Before-the-letter-opens
 
