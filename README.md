@@ -5,7 +5,7 @@ The repository was created on GitHub on November 27, 2026 (Some of the codes hav
 Repository website: https://github.com/hyz-eason/Before-the-letter-opens
 
 Purpose of the game:
-The pupose of the game is to introduce quantum communication to non-specialist. In the game, player will play as an eavesdropper(Eve), trying to intercept a love letter sent by ALice using BB84 protocal.
+The purpose of the game is to introduce quantum communication to non-specialist. In the game, player will play as an eavesdropper(Eve), trying to intercept a love letter sent by ALice using BB84 protocal.
 
 How to run the game:
 1. Unzip ‘Before the Letter Opens.zip’
